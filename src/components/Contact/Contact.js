@@ -73,11 +73,11 @@ const Contact = () => {
             <p>Feel free to reach out if you're looking for a developer, have a question, or just want to connect.</p>
             <div className="contact-item">
               <i className="fas fa-envelope"></i>
-              <div>shahidihabiba@gmail.com</div>
+              <div>habibashahidi64@gmail.com</div>
             </div>
             <div className="contact-item">
               <i className="fas fa-phone"></i>
-              <div>+91 7979955782 </div>
+              <div>+971 505125092 </div>
             </div>
             <div className="contact-item">
               <i className="fas fa-map-marker-alt"></i>

@@ -15,7 +15,7 @@ const About = () => {
             <p>I stay updated with the latest trends in mobile development and continuously strive to enhance my skills to deliver cutting-edge solutions.</p>
             <div className="about-actions">
               <a href="#contact" className="btn btn-primary">Get In Touch</a>
-              <a href="/files/Habiba_Shahidi_CV.pdf" download className="btn btn-secondary">
+              <a href="/files/Habiba_Dec25_CV.pdf" download className="btn btn-secondary">
                 Download CV
               </a>
             </div>

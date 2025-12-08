@@ -41,7 +41,7 @@ const Hero = () => {
   const handleDownloadCV = () => {
     // Using an anchor tag to trigger download
     const link = document.createElement('a');
-    link.href = '/files/Habiba_Shahidi_CV.pdf'; // Path to your CV file
+    link.href = '/files/Habiba_Dec25_CV.pdf'; // Path to your CV file
     link.download = 'Habiba_Shahidi_CV.pdf'; // Name of the downloaded file
     document.body.appendChild(link);
     link.click();
@@ -66,7 +66,7 @@ const Hero = () => {
           <div className="hero-image animate-image">
             <div className="profile-image-container">
               <img 
-                src="/images/profile.jpeg" 
+                src="/images/ProfilePic.jpeg" 
                 alt="Habiba Shahidi - React Native Developer" 
                 className="profile-image"
               />
