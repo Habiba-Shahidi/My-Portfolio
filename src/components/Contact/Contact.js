@@ -17,7 +17,7 @@ const Contact = () => {
    const socialLinks = {
     linkedin: "https://www.linkedin.com/in/habiba-shahidi🏅-440304216/",
     github: "https://github.com/Habiba-Shahidi",
-    portfolio: "https://yourportfolio.com"
+    portfolio: "https://693695f19520bfc07ef563f8--habibareact.netlify.app"
   };
 
   const handleChange = (e) => {

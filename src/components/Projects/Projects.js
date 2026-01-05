@@ -5,9 +5,9 @@ import './Projects.css';
 const Projects = () => {
   const projects = [
     {
-      title: 'Fitness Tracker App',
-      description: 'A comprehensive fitness application that tracks workouts, nutrition, and progress with beautiful charts.',
-      image: 'https://placehold.co/600x400/6C63FF/FFFFFF?text=Fitness+App',
+      title: 'Customer Relationship Management (CRM)',
+      description: 'A comprehensive application that tracks work, leads, and progress with beautiful charts.',
+      image: 'https://placehold.co/600x400/6C63FF/FFFFFF?text=CRM',
       appStore: '#',
       playStore: '#'
     },
@@ -19,9 +19,9 @@ const Projects = () => {
       playStore: '#'
     },
     {
-      title: 'Travel Guide App',
-      description: 'An interactive travel companion that suggests destinations, plans itineraries, and provides local insights.',
-      image: 'https://placehold.co/600x400/6C63FF/FFFFFF?text=Travel+App',
+      title: 'Learning Managemnt System (LMS)',
+      description: 'An interactive learning companion that suggests courses provide learning material, and quiz .',
+      image: 'https://placehold.co/600x400/6C63FF/FFFFFF?text=LMS',
       appStore: '#',
       playStore: '#'
     },
